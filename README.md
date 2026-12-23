@@ -1,2 +1,17 @@
-# Today-I-Learned
+# 📚 Today-I-Learned
+
 매일 배운 것을 기록하는 TIL (Today I Learned)
+
+## 2026년 12월
+
+| 날짜 | 주제 | 키워드 |
+|---|---|---|
+| [12/21 (월)](2026/12/2026-12-21.md) | AWS 기본 구조와 계정 보안 | Region·AZ, IAM, STS, Organizations, SCP |
+| [12/22 (화)](2026/12/2026-12-22.md) | 네트워킹, 컴퓨팅, 모니터링 | VPC, SG·NACL, Transit Gateway, EC2, Auto Scaling, CloudWatch |
+| [12/23 (수)](2026/12/2026-12-23.md) | AWS에서 개발하기 | S3, DynamoDB, Lambda, Cognito, 관찰 가능성 |
+
+## 구조
+
+```
+연도/월/날짜.md
+```
