@@ -9,6 +9,7 @@
 | [12/21 (월)](2026/12/2026-12-21.md) | AWS 기본 구조와 계정 보안 | Region·AZ, IAM, STS, Organizations, SCP |
 | [12/22 (화)](2026/12/2026-12-22.md) | 네트워킹, 컴퓨팅, 모니터링 | VPC, SG·NACL, Transit Gateway, EC2, Auto Scaling, CloudWatch |
 | [12/23 (수)](2026/12/2026-12-23.md) | AWS에서 개발하기 | S3, EBS·EFS, DynamoDB, Lambda, SQS·SNS, Cognito |
+| [12/24 (목)](2026/12/2026-12-24.md) | S3와 DynamoDB를 코드로 다루기 | S3, Waiter, DynamoDB, Query·Scan, GSI·LSI, RCU·WCU |
 
 ## 구조
 
