@@ -13,6 +13,7 @@
 | [12/28 (월)](2026/12/2026-12-28.md) | API Gateway와 Cognito, AI-DLC | REST·HTTP·WebSocket API, 매핑 템플릿, JWT, Authorizer, Lambda, AI-DLC |
 | [12/29 (화)](2026/12/2026-12-29.md) | Terraform과 서버리스 AI 에이전트 | Terraform, State, 모듈, SQS·DLQ, Checkov, CodeBuild |
 | [12/30 (수)](2026/12/2026-12-30.md) | 컨테이너 이미지 만들고 ECR에 올리기 | Docker, 레이어, 멀티 스테이지, 멀티 아키텍처, ECR, ECS·EKS, CodePipeline |
+| [12/31 (목)](2026/12/2026-12-31.md) | ECS 블루/그린 배포와 관찰 가능성 | 배포 전략, CodeDeploy, ALB, SLI·SLO, 오류 예산, CloudWatch 경보 |
 
 ## 구조
 
